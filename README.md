@@ -35,6 +35,9 @@ An interactive Power BI dashboard developed to analyze retail sales performance,
 1. Download the Power BI (.pbix) file.
 2. Open it in Power BI Desktop.
 3. Explore the dashboard using interactive filters.
+    ## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
 
 ## Author
 Naimisha Chaudhary
